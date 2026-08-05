@@ -1,118 +1,96 @@
-# 🍕 Pizza Sales SQL Analysis
+# 🍕 Pizza Sales Analysis using Python
 
 ## 📌 Project Overview
 
-This project analyzes a Pizza Sales dataset using **MySQL** to uncover valuable business insights. The analysis answers real-world business questions related to sales performance, customer preferences, revenue generation, and ordering trends using SQL queries.
-
-The project demonstrates proficiency in SQL concepts such as **JOINs, Aggregate Functions, GROUP BY, Subqueries, Common Table Expressions (CTEs), Window Functions, Date Functions, and Business Analytics**.
+This project performs an end-to-end exploratory data analysis (EDA) on a Pizza Sales dataset using Python. The goal is to extract meaningful business insights, identify sales trends, and visualize key performance metrics that can support data-driven decision-making.
 
 ---
 
-## 🎯 Objective
+## 🎯 Objectives
 
-The primary goal of this project is to transform raw transactional data into meaningful business insights by answering key analytical questions that support data-driven decision making.
+* Analyze pizza sales performance.
+* Identify top-selling pizzas and categories.
+* Calculate total revenue and order trends.
+* Explore customer ordering behavior.
+* Generate actionable business insights through data visualization.
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Technologies Used
 
-* MySQL
-* SQL
-* MySQL Workbench
+* Python
+* Jupyter Notebook
+* Pandas
+* NumPy
+* Matplotlib
 * Git & GitHub
 
 ---
 
 ## 📂 Dataset
 
-The dataset contains information about:
+The dataset contains information such as:
 
-* Orders
-* Order Details
-* Pizza Types
-* Pizza Categories
-* Pizza Sizes
-* Prices
-* Quantity Sold
+* Order ID
 * Order Date & Time
+* Pizza Name
+* Pizza Category
+* Pizza Size
+* Quantity
+* Unit Price
+* Total Price
 
 ---
 
-## 📊 Business Questions Solved
+## 📊 Analysis Performed
 
-### 🟢 Basic Analysis
-
-* Total number of orders
-* Total revenue generated
-* Highest-priced pizza
-* Most common pizza size ordered
-* Top 5 most ordered pizza types
-
-### 🟡 Intermediate Analysis
-
-* Total quantity sold by pizza category
-* Order distribution by hour
-* Category-wise pizza distribution
-* Average pizzas ordered per day
-* Top 3 pizzas based on revenue
-
-### 🔴 Advanced Analysis
-
-* Revenue contribution (%) by pizza category
-* Cumulative revenue over time
-* Top-performing pizza in each category
-* Revenue ranking using Window Functions
-* Business trend analysis using CTEs
-
----
-
-## 💡 SQL Concepts Used
-
-* SELECT
-* WHERE
-* ORDER BY
-* GROUP BY
-* HAVING
-* INNER JOIN
-* Aggregate Functions (`SUM()`, `AVG()`, `COUNT()`)
-* Date & Time Functions
-* CASE Statements
-* Common Table Expressions (CTEs)
-* Window Functions
-
-  * `RANK()`
-  * `DENSE_RANK()`
-  * `ROW_NUMBER()`
-  * `SUM() OVER()`
+* Data Loading and Inspection
+* Data Cleaning
+* Handling Missing Values
+* Data Type Conversion
+* Descriptive Statistics
+* Revenue Analysis
+* Best Selling Pizzas
+* Category-wise Sales Analysis
+* Size-wise Sales Analysis
+* Daily & Monthly Sales Trends
+* Peak Ordering Hours
+* Business Insights
 
 ---
 
 ## 📈 Key Insights
 
 * Identified the highest revenue-generating pizza.
-* Determined the most popular pizza sizes among customers.
-* Analyzed hourly ordering patterns to identify peak business hours.
-* Measured category-wise sales performance.
-* Ranked pizzas based on revenue and quantity sold.
-* Calculated cumulative revenue trends for business growth analysis.
+* Found the most popular pizza category and size.
+* Analyzed sales trends over time.
+* Identified peak ordering hours.
+* Evaluated customer purchasing patterns.
+
+---
+
+## 📚 Python Libraries Used
+
+```python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+```
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-Pizza-Sales-SQL-Analysis/
+Pizza-Sales-Python-Analysis/
 │
 ├── Dataset/
-│   ├── orders.csv
-│   ├── order_details.csv
-│   ├── pizzas.csv
-│   └── pizza_types.csv
+│   └── pizza_sales.csv
 │
-├── SQL Queries/
-│   └── pizza_sales_analysis.sql
-│
+├── Pizza_Sales_Analysis.ipynb
+├── pizza_sales_analysis.py
 ├── README.md
+└── Project_Report.pdf
 ```
 
 ---
@@ -120,33 +98,38 @@ Pizza-Sales-SQL-Analysis/
 ## 🚀 Skills Demonstrated
 
 * Data Cleaning
-* Data Analysis
-* Business Problem Solving
-* SQL Query Optimization
-* Relational Database Management
-* Analytical Thinking
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+* Business Analytics
+* Python Programming
+* Problem Solving
 
 ---
 
-## 📚 Learning Outcomes
+## 📄 Project Report
 
-Through this project, I strengthened my understanding of:
-
-* Writing complex SQL queries
-* Working with relational databases
-* Performing business-oriented data analysis
-* Extracting actionable insights from sales data
-* Using SQL for real-world analytics projects
+A detailed report containing the complete analysis and findings is available in the repository.
 
 ---
 
-## ⭐ Repository Highlights
 
-✔ End-to-End SQL Analysis
-✔ Real Business Scenario
-✔ Beginner to Advanced SQL Queries
-✔ Portfolio Ready Project
-✔ Recruiter Friendly Documentation
+```md
+![Revenue Analysis](images/revenue_chart.png)
+
+![Sales Trend](images/sales_trend.png)
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+This project helped strengthen my skills in:
+
+* Python for Data Analysis
+* Data Visualization
+* Business Intelligence
+* Exploratory Data Analysis (EDA)
+* Real-world Sales Analytics
 
 ---
 
@@ -154,8 +137,8 @@ Through this project, I strengthened my understanding of:
 
 **Harshal Patil**
 
-* 💼 Aspiring Data Analyst
-* 📊 SQL | Excel | Power BI | Python
-* 🌱 Currently building end-to-end Data Analytics projects
+Aspiring Data Analyst
 
-If you found this project helpful, don't forget to **⭐ Star** the repository.
+**Skills:** SQL • Python • Pandas • NumPy • Excel • Power BI • Git
+
+⭐ If you found this project helpful, consider giving it a Star!
